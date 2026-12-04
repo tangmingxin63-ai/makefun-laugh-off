@@ -1,0 +1,8 @@
+{
+  "runtime": "v24.22.3",
+  "runs": 2,
+  "output": "entry.txt",
+  "bytes": 86,
+  "codepoints": 86,
+  "sha256": "fbad9b3a07a96a6ce8fa27fbf21e89e95af6d7e2bb438b41da88e67abf4134ac"
+}
